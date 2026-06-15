@@ -1,0 +1,22 @@
+# Compiled MQL5 binaries
+*.ex5
+*.ex4
+
+# Strategy Tester / optimization output
+/reports/
+*.htm
+*.html
+*.xml
+
+# MetaEditor temp
+*.log
+*.tmp
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Claude Code — local config + project instructions (not published)
+.claude/
+CLAUDE.md
